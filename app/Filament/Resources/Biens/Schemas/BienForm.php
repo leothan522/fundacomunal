@@ -25,6 +25,10 @@ class BienForm
                             ->label('Serial / Identificador')
                             ->required()
                             ->unique(ignoreRecord: true),
+                        TextInput::make('numero_bien')
+                            ->label('Número de Bien')
+                            ->nullable()
+                            ->unique(ignoreRecord: true),
                         self::formSelect('bienes_ubicaciones_id', 'Ubicación', 'ubicacion', true),
                         self::formSelect('bienes_condiciones_id', 'Condición', 'condicion', true),
                     ])

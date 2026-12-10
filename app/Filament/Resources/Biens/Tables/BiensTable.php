@@ -52,6 +52,14 @@ class BiensTable
                     ->label('Serial / ID')
                     ->formatStateUsing(fn(string $state) => Str::upper($state))
                     ->searchable()
+                    ->wrap()
+                    ->visibleFrom('md'),
+                TextColumn::make('numero_bien')
+                    ->label('Número de Bien')
+                    ->formatStateUsing(fn(string $state) => Str::upper($state))
+                    ->searchable()
+                    ->wrap()
+                    ->alignCenter()
                     ->visibleFrom('md'),
                 TextColumn::make('tipo.nombre')
                     ->label('Tipo / Categoría')
@@ -158,6 +166,7 @@ class BiensTable
                     ExcelExport::make()->withColumns([
                         Column::make('tipo.nombre')->heading('Tipo / Categoría')->formatStateUsing(fn($state) => Str::upper($state)),
                         Column::make('serial')->heading('Serial / Identificador')->formatStateUsing(fn($state) => Str::upper($state)),
+                        Column::make('numero_bien')->heading('Número de Bien')->formatStateUsing(fn($state) => Str::upper($state)),
                         Column::make('ubicacion.nombre')->heading('Ubicación')->formatStateUsing(fn($state) => Str::upper($state)),
                         Column::make('condicion.nombre')->heading('Condición')->formatStateUsing(fn($state) => Str::upper($state)),
                         Column::make('marca.nombre')->heading('Marca')->formatStateUsing(fn($state) => Str::upper($state)),

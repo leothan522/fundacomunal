@@ -33,6 +33,15 @@ class BienInfoList
                         ->weight(FontWeight::Bold)
                         ->color('primary')
                         ->copyable(),
+                    TextEntry::make('numero_bien')
+                        ->label('Número de Bien')
+                        ->formatStateUsing(fn(string $state): string => Str::upper($state))
+                        ->default('-')
+                        ->inlineLabel()
+                        ->size(TextSize::Medium)
+                        ->weight(FontWeight::Bold)
+                        ->color('primary')
+                        ->copyable(),
                     TextEntry::make('ubicacion.nombre')
                         ->label('Ubicación')
                         ->formatStateUsing(fn(string $state): string => Str::upper($state))

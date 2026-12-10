@@ -14,6 +14,7 @@ class Bien extends Model
 
     protected $fillable = [
         'serial',
+        'numero_bien',
         'bienes_ubicaciones_id',
         'bienes_condiciones_id',
         'bienes_tipos_id',
