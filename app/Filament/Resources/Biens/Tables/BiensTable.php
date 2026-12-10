@@ -56,6 +56,7 @@ class BiensTable
                     ->visibleFrom('md'),
                 TextColumn::make('numero_bien')
                     ->label('Número de Bien')
+                    ->default('-')
                     ->formatStateUsing(fn(string $state) => Str::upper($state))
                     ->searchable()
                     ->wrap()
