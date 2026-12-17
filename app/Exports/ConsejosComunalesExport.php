@@ -27,9 +27,9 @@ class ConsejosComunalesExport implements FromView, WithTitle, ShouldAutoSize, Wi
     public function columnFormats(): array
     {
         return [
-            'J' => NumberFormat::FORMAT_DATE_DDMMYYYY,
             'K' => NumberFormat::FORMAT_DATE_DDMMYYYY,
-            'M' => NumberFormat::FORMAT_DATE_DDMMYYYY,
+            'L' => NumberFormat::FORMAT_DATE_DDMMYYYY,
+            'N' => NumberFormat::FORMAT_DATE_DDMMYYYY,
         ];
     }
 }
